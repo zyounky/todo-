@@ -1,0 +1,15 @@
+<resources>
+    <!-- Название приложения. -->
+    <string name="app_name">Todo List</string>
+    <string name="main_title">My Tasks</string>
+    <string name="main_subtitle">Простой список дел на каждый день</string>
+    <string name="add_task_title">Добавить задачу</string>
+    <string name="task_hint">Что нужно сделать?</string>
+    <string name="add_task_button">Добавить</string>
+    <string name="stats_total">Всего</string>
+    <string name="stats_completed">Выполнено</string>
+    <string name="empty_state_text">Добавьте первую задачу, и она появится здесь.</string>
+    <string name="task_status_done">Готово</string>
+    <string name="task_status_in_progress">В работе</string>
+    <string name="delete_task">Удалить задачу</string>
+</resources>

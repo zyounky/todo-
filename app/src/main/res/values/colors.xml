@@ -1,0 +1,8 @@
+<resources>
+    <!-- Небольшую палитру вынес в ресурсы, чтобы не разбрасывать цвета по layout-файлам. -->
+    <color name="screen_background">#FFFBF5</color>
+    <color name="card_background">#F1ECE3</color>
+    <color name="primary_text">#1E1E1E</color>
+    <color name="task_secondary_text">#8A7E72</color>
+    <color name="task_done_text">#2F6B57</color>
+</resources>
